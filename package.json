@@ -1,0 +1,30 @@
+{
+  "name": "expirystock",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc --noEmit && vite build",
+    "test": "vitest run",
+    "cap:sync": "npm run build && cap sync android",
+    "android:debug": "npm run cap:sync && cd android && ./gradlew assembleDebug bundleDebug"
+  },
+  "dependencies": {
+    "@capacitor-mlkit/barcode-scanning": "^8.2.2",
+    "@capacitor/android": "^8.7.1",
+    "@capacitor/core": "^8.7.1",
+    "@capacitor/filesystem": "^8.1.6",
+    "@capacitor/local-notifications": "^8.3.2",
+    "@capacitor/preferences": "^8.0.1",
+    "@capacitor/share": "^8.0.3",
+    "@capgo/native-purchases": "^8.11.2",
+    "html5-qrcode": "^2.3.9"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.7.1",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.0",
+    "vitest": "^4.0.0"
+  }
+}

@@ -1,0 +1,20 @@
+node_modules/
+dist/
+*.log
+android/app/build/
+android/build/
+android/.gradle/
+android/local.properties
+*.keystore
+*.jks
+keystore.properties
+
+.gradle-home/
+.tmp/
+
+# Binary assets are kept outside this repo (snapshot push is text-only).
+# Launcher/splash are vector drawables; store graphics live in release-assets/ locally.
+release-assets/
+android/gradle/wrapper/gradle-wrapper.jar
+android/app/src/main/res/mipmap-*/**/*.png
+android/app/src/main/res/drawable*/**/*.png

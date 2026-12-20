@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ExpiryStock launcher foreground: stock box + orange expiry clock badge. Vector only, no PNG. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- box top -->
+    <path android:fillColor="#E8A85C" android:pathData="M50,24 L76,37 L50,50 L24,37 Z"/>
+    <!-- box left face -->
+    <path android:fillColor="#B97832" android:pathData="M24,37 L50,50 L50,80 L24,67 Z"/>
+    <!-- box right face -->
+    <path android:fillColor="#D18F42" android:pathData="M50,50 L76,37 L76,67 L50,80 Z"/>
+    <!-- tape seam -->
+    <path android:fillColor="#8A5A24" android:pathData="M47,25.5 L53,25.5 L53,48.5 L47,48.5 Z"/>
+    <path android:strokeColor="#8A5A24" android:strokeWidth="2.5" android:pathData="M50,50 L50,80"/>
+    <!-- expiry clock badge -->
+    <path android:fillColor="#FFB020" android:strokeColor="#071A16" android:strokeWidth="3"
+        android:pathData="M56,74 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0"/>
+    <path android:strokeColor="#071A16" android:strokeWidth="3.5" android:strokeLineCap="round"
+        android:pathData="M72,74 L72,64 M72,74 L79,78"/>
+</vector>

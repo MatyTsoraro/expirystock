@@ -1,0 +1,1 @@
+{"compilerOptions":{"target":"ES2022","module":"ESNext","moduleResolution":"bundler","strict":true,"lib":["ES2022","DOM","DOM.Iterable"],"types":["vite/client"],"skipLibCheck":true,"forceConsistentCasingInFileNames":true,"noUncheckedIndexedAccess":true},"include":["src","tests","vite.config.ts","capacitor.config.ts"]}
